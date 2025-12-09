@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>MY OWN WEBSITE</title>
+    <style>
+        * {
+            margin:0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+            overflow-x: hidden;
+            color: #fff;
+        }
+
+        /* For Background */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+           background: rgb(8, 8, 8);
+            background-position: center;
+           background-size: cover;
+            width:100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 80px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            
+        }
+
+        .menu-bar {
+            display: flex;
+            gap: 80px;
+            list-style: none;
+        }
+
+        .menu-bar a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+         .menu-bar a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background:goldenrod;
+            transition: width 0.3s;
+        }
+
+        .menu-bar a:hover::after {
+            width: 100%;
+        }
+
+
+
+    
+      
+        /* Hero Section */
+        .text{
+            min-height: 100vh;
+            display: flex;
+            align-items: left;
+            justify-content: space-between;
+            padding: 180px 40px 60px;
+            gap: 60px;
+        }
+
+        .text-box{
+            flex: 1;
+            max-width: 650px;
+            animation: slideInLeft 1s ease-out;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .text-box h1 {
+            font-size: 52px;
+            font-family:"playfair display";
+            line-height: 1.1;
+            margin-bottom: 30px;
+            color: white;
+            text-align: right;         
+            padding-top: 9%;
+            padding-right: 10%;
+        }
+
+        .text-box h1 .highlight {
+            display: block;
+            font-family:"playfair display",Georgia;
+            font-size: 72px;
+            background: goldenrod;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+       
+
+        /* Login */
+        .login-card {
+            flex: 0 0 400px;
+            background: transparent;
+            border-radius: 18px;
+            height: 500px;
+            padding: 40px;
+            animation: slideInRight 1s ease-out;
+             margin-top: -60px;
+             margin-left: -40px;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+                .login-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .login-title {
+            background:transparent;
+            color: #fff;
+            padding: 15px;
+            border-radius: 15px;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .detail {
+            margin-bottom: 25px;
+        }
+
+        .detail input {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            color: #fff;
+            font-size: 16px;
+            outline: none;
+            transition: all 0.3s;
+        }
+        .detail input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .login-btn {
+            width: 50%;
+            top: 10%;;
+            padding: 6px;
+            display: block;
+            background: goldenrod;
+            border: none;
+            border-radius: 25px;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin:20px auto 0 auto;
+        }
+
+        .login-btn:hover {
+            transform: translateY(-2px);
+        }
+        .signup-text {
+            text-align: center;
+            color: #b8c5d6;
+            margin-bottom: 25px;
+        }
+
+        .signup-text a {
+            color:goldenrod;
+            text-decoration: none;
+            font-weight: 600;
+        }
+ 
+    
+    </style>
+</head>
+<body>
+    <div class="background">
+        <div class="stars" id="stars"></div>
+        <img src="estate.jpg" style="width: 900px;height: 700px;border-radius: 40px;padding: 20px;">
+    </div>
+
+    <nav>
+
+        <ul class="menu-bar">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#service">SERVICE</a></li>
+            <li><a href="#design">DESIGN</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="#info">INFO</a></li>
+        </ul>
+                <div class="logo">
+            <div class="logo-icon"></div>
+            <img src="home.jpg" style="height: 100px;width: 100px;">
+        </div>
+    </nav>
+
+    <section class="text">
+        <div class="text-box">
+            <h1>
+                GET YOUR
+                <span class="highlight">DREAM</span>
+                HOME
+            </h1>
+        </div>
+
+        <div class="login-card">
+            <div class="login-header">
+                <p style="font-size: 40px;font-family: Impact, Haettenschweiler, sans-serif;gap: 20px;color: goldenrod;"> RE@L    ESTATE</p>
+                <div class="login-title">Create an account</div>
+            </div>
+            <form>
+                <div class="detail">
+                    <p style="font-size: 20px;color: gray;">Email </p><br>
+                    <input type="email" placeholder="Enter Email Here" required >
+                </div>
+                <div class="detail">
+                     <p style="font-size: 20px;color: gray;">Password </p><br> 
+                    <input type="password" placeholder="Enter Password Here" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+                <br>
+                <br>
+            </form>
+            <div class="signup-text">
+                Don't have an account? <br>
+                <a href="#">Sign up</a> here
+            </div>
+              
+                </div>
+            </div>
+        </div>
+    </section>
+      
+</body>
+</html>
